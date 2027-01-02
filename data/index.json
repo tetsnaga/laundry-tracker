@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2027-01-01T23:00:01.644+00:00",
+  "updated_at_utc": "2027-01-02T00:00:02.102+00:00",
   "last_poll_status": "ok",
   "observation_files": [
     "observations/2026-09-21.csv",
@@ -102,6 +102,7 @@
     "observations/2026-12-29.csv",
     "observations/2026-12-30.csv",
     "observations/2026-12-31.csv",
-    "observations/2027-01-01.csv"
+    "observations/2027-01-01.csv",
+    "observations/2027-01-02.csv"
   ]
 }
